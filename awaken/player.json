@@ -2,7 +2,7 @@
   "login": "tuilatri",
   "level": 10,
   "overall": "A",
-  "overallPercentile": 0.8836454912268611,
+  "overallPercentile": 0.883722387480602,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 482,
+      "value": 486,
       "rank": "A",
-      "percentile": 0.929434941591178
+      "percentile": 0.9301565558035036
     },
     {
       "code": "AGI",
@@ -49,6 +49,13 @@
     }
   ],
   "events": [
+    {
+      "kind": "achievement",
+      "subject": "unbroken",
+      "from": "0",
+      "to": "1",
+      "at": "2026-11-29T23:07:04.283Z"
+    },
     {
       "kind": "level",
       "subject": "Level",
@@ -104,12 +111,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 482
+      "value": 486
     },
     {
       "id": "unbroken",
-      "tier": 0,
-      "value": 6
+      "tier": 1,
+      "value": 7
     },
     {
       "id": "night-owl",
@@ -124,7 +131,7 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 17
+      "value": 19
     },
     {
       "id": "gate-opener",
@@ -194,7 +201,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 45
+      "value": 47
     },
     {
       "id": "boss-slayer",
@@ -214,6 +221,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-29",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-28",
         "cleared": 1,
@@ -483,7 +495,7 @@
     "perfectDays": 6,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 45,
+    "questsDone": 47,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -501,5 +513,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-11-28T22:46:52.004Z"
+  "syncedAt": "2026-11-29T23:07:04.283Z"
 }
