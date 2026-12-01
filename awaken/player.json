@@ -51,6 +51,20 @@
   "events": [
     {
       "kind": "achievement",
+      "subject": "daily-grinder",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-01T07:42:46.257Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "quest-hunter",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-01T07:42:46.257Z"
+    },
+    {
+      "kind": "achievement",
       "subject": "unbroken",
       "from": "0",
       "to": "1",
@@ -76,20 +90,6 @@
       "from": "B",
       "to": "A",
       "at": "2026-11-25T01:25:06.625Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "8",
-      "to": "9",
-      "at": "2026-11-24T03:19:32.369Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "C",
-      "to": "B",
-      "at": "2026-11-24T03:19:32.369Z"
     }
   ],
   "achievements": [
@@ -121,7 +121,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 34
+      "value": 33
     },
     {
       "id": "early-bird",
@@ -190,8 +190,8 @@
     },
     {
       "id": "daily-grinder",
-      "tier": 0,
-      "value": 6
+      "tier": 1,
+      "value": 7
     },
     {
       "id": "perfect-week",
@@ -200,8 +200,8 @@
     },
     {
       "id": "quest-hunter",
-      "tier": 0,
-      "value": 47
+      "tier": 1,
+      "value": 50
     },
     {
       "id": "boss-slayer",
@@ -221,6 +221,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 2,
@@ -492,10 +497,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 6,
-    "run": 0,
+    "perfectDays": 7,
+    "run": 1,
     "bestRun": 3,
-    "questsDone": 47,
+    "questsDone": 50,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -513,5 +518,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-11-29T23:07:04.283Z"
+  "syncedAt": "2026-12-01T07:42:46.257Z"
 }
