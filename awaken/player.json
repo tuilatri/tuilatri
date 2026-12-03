@@ -2,26 +2,26 @@
   "login": "tuilatri",
   "level": 11,
   "overall": "A",
-  "overallPercentile": 0.8843393318340408,
+  "overallPercentile": 0.8848095925048601,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
     "element": "Arcane",
     "from": "Python"
   },
-  "title": "Gate Opener",
+  "title": "Flawless",
   "stats": [
     {
       "code": "STR",
-      "value": 506,
+      "value": 519,
       "rank": "A",
-      "percentile": 0.9335971545964034
+      "percentile": 0.935693649383619
     },
     {
       "code": "AGI",
-      "value": 118,
+      "value": 122,
       "rank": "SS",
-      "percentile": 0.9891553380556661
+      "percentile": 0.9897627166961516
     },
     {
       "code": "INT",
@@ -49,6 +49,13 @@
     }
   ],
   "events": [
+    {
+      "kind": "achievement",
+      "subject": "flawless",
+      "from": "2",
+      "to": "3",
+      "at": "2026-12-03T18:48:29.483Z"
+    },
     {
       "kind": "level",
       "subject": "Level",
@@ -83,20 +90,13 @@
       "from": "9",
       "to": "10",
       "at": "2026-11-27T01:00:06.101Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "AGI",
-      "from": "S",
-      "to": "SS",
-      "at": "2026-11-26T00:58:57.221Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 117
+      "value": 122
     },
     {
       "id": "quickdraw",
@@ -111,17 +111,17 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 506
+      "value": 519
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 10
+      "value": 11
     },
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 34
+      "value": 37
     },
     {
       "id": "early-bird",
@@ -131,12 +131,12 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 18
+      "value": 17
     },
     {
       "id": "gate-opener",
       "tier": 3,
-      "value": 93
+      "value": 92
     },
     {
       "id": "raider",
@@ -145,8 +145,8 @@
     },
     {
       "id": "flawless",
-      "tier": 2,
-      "value": 99
+      "tier": 3,
+      "value": 100
     },
     {
       "id": "healer",
@@ -201,12 +201,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 53
+      "value": 55
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 3
+      "value": 4
     },
     {
       "id": "escape-artist",
@@ -221,6 +221,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-03",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-01",
         "cleared": 3,
@@ -503,10 +508,11 @@
       }
     ],
     "perfectDays": 8,
-    "run": 2,
+    "run": 0,
     "bestRun": 3,
-    "questsDone": 53,
+    "questsDone": 55,
     "bosses": [
+      "2026-11-30",
       "2026-11-23",
       "2026-11-16",
       "2026-10-05"
@@ -523,5 +529,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-02T14:25:29.745Z"
+  "syncedAt": "2026-12-03T18:48:29.483Z"
 }
