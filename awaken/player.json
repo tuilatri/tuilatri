@@ -2,7 +2,7 @@
   "login": "tuilatri",
   "level": 11,
   "overall": "A",
-  "overallPercentile": 0.8848095925048601,
+  "overallPercentile": 0.8851302302331571,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 519,
+      "value": 527,
       "rank": "A",
-      "percentile": 0.935693649383619
+      "percentile": 0.9369329366753061
     },
     {
       "code": "AGI",
-      "value": 122,
+      "value": 124,
       "rank": "SS",
-      "percentile": 0.9897627166961516
+      "percentile": 0.9900485310882534
     },
     {
       "code": "INT",
@@ -83,20 +83,13 @@
       "from": "0",
       "to": "1",
       "at": "2026-11-29T23:07:04.283Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "9",
-      "to": "10",
-      "at": "2026-11-27T01:00:06.101Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 122
+      "value": 124
     },
     {
       "id": "quickdraw",
@@ -111,17 +104,17 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 519
+      "value": 527
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 11
+      "value": 12
     },
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 37
+      "value": 36
     },
     {
       "id": "early-bird",
@@ -186,12 +179,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 72
+      "value": 73
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 8
+      "value": 9
     },
     {
       "id": "perfect-week",
@@ -201,7 +194,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 55
+      "value": 58
     },
     {
       "id": "boss-slayer",
@@ -221,6 +214,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-04",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-03",
         "cleared": 2,
@@ -507,10 +505,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 8,
-    "run": 0,
+    "perfectDays": 9,
+    "run": 1,
     "bestRun": 3,
-    "questsDone": 55,
+    "questsDone": 58,
     "bosses": [
       "2026-11-30",
       "2026-11-23",
@@ -529,5 +527,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-03T18:48:29.483Z"
+  "syncedAt": "2026-12-04T23:53:09.426Z"
 }
