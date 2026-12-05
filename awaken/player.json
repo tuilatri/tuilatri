@@ -2,7 +2,7 @@
   "login": "tuilatri",
   "level": 11,
   "overall": "A",
-  "overallPercentile": 0.8851302302331571,
+  "overallPercentile": 0.8853792499496882,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 527,
+      "value": 531,
       "rank": "A",
-      "percentile": 0.9369329366753061
+      "percentile": 0.9375386789491923
     },
     {
       "code": "AGI",
-      "value": 124,
+      "value": 125,
       "rank": "SS",
-      "percentile": 0.9900485310882534
+      "percentile": 0.9901872373007301
     },
     {
       "code": "INT",
@@ -89,7 +89,7 @@
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 124
+      "value": 125
     },
     {
       "id": "quickdraw",
@@ -104,12 +104,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 527
+      "value": 531
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 12
+      "value": 13
     },
     {
       "id": "night-owl",
@@ -124,7 +124,7 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 17
+      "value": 18
     },
     {
       "id": "gate-opener",
@@ -179,7 +179,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 73
+      "value": 74
     },
     {
       "id": "daily-grinder",
@@ -194,7 +194,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 58
+      "value": 60
     },
     {
       "id": "boss-slayer",
@@ -214,6 +214,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-05",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-04",
         "cleared": 3,
@@ -506,9 +511,9 @@
       }
     ],
     "perfectDays": 9,
-    "run": 1,
+    "run": 0,
     "bestRun": 3,
-    "questsDone": 58,
+    "questsDone": 60,
     "bosses": [
       "2026-11-30",
       "2026-11-23",
@@ -527,5 +532,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-04T23:53:09.426Z"
+  "syncedAt": "2026-12-05T23:14:00.800Z"
 }
