@@ -2,7 +2,7 @@
   "login": "tuilatri",
   "level": 11,
   "overall": "A",
-  "overallPercentile": 0.8853792499496882,
+  "overallPercentile": 0.8861977671775828,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 531,
-      "rank": "A",
-      "percentile": 0.9375386789491923
+      "value": 552,
+      "rank": "S",
+      "percentile": 0.9405752045210275
     },
     {
       "code": "AGI",
-      "value": 125,
+      "value": 126,
       "rank": "SS",
-      "percentile": 0.9901872373007301
+      "percentile": 0.9903232383444447
     },
     {
       "code": "INT",
@@ -50,18 +50,18 @@
   ],
   "events": [
     {
-      "kind": "achievement",
-      "subject": "flawless",
-      "from": "2",
-      "to": "3",
-      "at": "2026-12-03T18:48:29.483Z"
+      "kind": "stat",
+      "subject": "STR",
+      "from": "A",
+      "to": "S",
+      "at": "2026-12-11T08:31:11.708Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 125
+      "value": 126
     },
     {
       "id": "quickdraw",
@@ -76,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 531
+      "value": 552
     },
     {
       "id": "unbroken",
@@ -86,7 +86,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 36
+      "value": 39
     },
     {
       "id": "early-bird",
@@ -96,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 18
+      "value": 17
     },
     {
       "id": "gate-opener",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 71
+      "value": 74
     },
     {
       "id": "daily-grinder",
@@ -166,12 +166,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 67
+      "value": 68
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 4
+      "value": 5
     },
     {
       "id": "escape-artist",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-10",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-09",
         "cleared": 1,
@@ -480,18 +485,14 @@
         "date": "2026-10-11",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-10",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 10,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 67,
+    "questsDone": 68,
     "bosses": [
+      "2026-12-07",
       "2026-11-30",
       "2026-11-23",
       "2026-11-16",
@@ -509,5 +510,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-10T06:50:38.224Z"
+  "syncedAt": "2026-12-11T08:31:11.708Z"
 }
