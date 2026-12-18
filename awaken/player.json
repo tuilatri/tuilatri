@@ -2,7 +2,7 @@
   "login": "tuilatri",
   "level": 12,
   "overall": "A",
-  "overallPercentile": 0.8925565391379062,
+  "overallPercentile": 0.89265323526672,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 637,
+      "value": 639,
       "rank": "S",
-      "percentile": 0.9508012422409542
+      "percentile": 0.9510083486417115
     },
     {
       "code": "AGI",
@@ -76,13 +76,6 @@
       "from": "0",
       "to": "1",
       "at": "2026-12-12T08:44:58.847Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "STR",
-      "from": "A",
-      "to": "S",
-      "at": "2026-12-11T08:31:11.708Z"
     }
   ],
   "achievements": [
@@ -104,7 +97,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 637
+      "value": 639
     },
     {
       "id": "unbroken",
@@ -179,7 +172,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 79
+      "value": 80
     },
     {
       "id": "daily-grinder",
@@ -194,7 +187,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 85
+      "value": 87
     },
     {
       "id": "boss-slayer",
@@ -214,6 +207,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-18",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-17",
         "cleared": 3,
@@ -508,17 +506,12 @@
         "date": "2026-10-19",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-18",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 13,
-    "run": 1,
+    "run": 0,
     "bestRun": 3,
-    "questsDone": 85,
+    "questsDone": 87,
     "bosses": [
       "2026-12-14",
       "2026-12-07",
@@ -540,5 +533,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-17T21:11:04.353Z"
+  "syncedAt": "2026-12-18T21:08:02.527Z"
 }
