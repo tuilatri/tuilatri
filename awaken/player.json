@@ -2,7 +2,7 @@
   "login": "tuilatri",
   "level": 12,
   "overall": "A",
-  "overallPercentile": 0.8954686528998799,
+  "overallPercentile": 0.8957205545710549,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 676,
+      "value": 684,
       "rank": "S",
-      "percentile": 0.9546105433312578
+      "percentile": 0.9553359695309577
     },
     {
       "code": "AGI",
-      "value": 167,
+      "value": 170,
       "rank": "SS",
-      "percentile": 0.9942126349947101
+      "percentile": 0.9944052140567502
     },
     {
       "code": "INT",
@@ -53,12 +53,12 @@
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 167
+      "value": 170
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 96
+      "value": 94
     },
     {
       "id": "yolo",
@@ -68,12 +68,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 676
+      "value": 684
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 16
+      "value": 17
     },
     {
       "id": "night-owl",
@@ -143,12 +143,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 84
+      "value": 85
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 16
+      "value": 17
     },
     {
       "id": "perfect-week",
@@ -158,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 98
+      "value": 101
     },
     {
       "id": "boss-slayer",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-23",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-22",
         "cleared": 3,
@@ -472,17 +477,12 @@
         "date": "2026-10-24",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-23",
-        "cleared": 0,
-        "total": 3
       }
     ],
-    "perfectDays": 16,
-    "run": 2,
+    "perfectDays": 17,
+    "run": 3,
     "bestRun": 3,
-    "questsDone": 98,
+    "questsDone": 101,
     "bosses": [
       "2026-12-14",
       "2026-12-07",
@@ -504,5 +504,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-22T21:55:49.050Z"
+  "syncedAt": "2026-12-23T21:55:21.257Z"
 }
