@@ -2,7 +2,7 @@
   "login": "tuilatri",
   "level": 13,
   "overall": "A",
-  "overallPercentile": 0.8975992435294559,
+  "overallPercentile": 0.8977569157482321,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 738,
+      "value": 744,
       "rank": "S",
-      "percentile": 0.9598001643506661
+      "percentile": 0.960253816835658
     },
     {
       "code": "AGI",
-      "value": 197,
+      "value": 199,
       "rank": "SSS",
-      "percentile": 0.9957985057454142
+      "percentile": 0.9958818343343117
     },
     {
       "code": "INT",
@@ -68,7 +68,7 @@
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 197
+      "value": 199
     },
     {
       "id": "quickdraw",
@@ -83,12 +83,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 738
+      "value": 744
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 21
+      "value": 22
     },
     {
       "id": "night-owl",
@@ -158,12 +158,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 89
+      "value": 90
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 19
+      "value": 20
     },
     {
       "id": "perfect-week",
@@ -173,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 111
+      "value": 114
     },
     {
       "id": "boss-slayer",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-28",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-27",
         "cleared": 3,
@@ -487,17 +492,12 @@
         "date": "2026-10-29",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-28",
-        "cleared": 0,
-        "total": 3
       }
     ],
-    "perfectDays": 19,
-    "run": 2,
+    "perfectDays": 20,
+    "run": 3,
     "bestRun": 3,
-    "questsDone": 111,
+    "questsDone": 114,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -520,5 +520,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-27T21:26:11.637Z"
+  "syncedAt": "2026-12-29T01:04:17.865Z"
 }
