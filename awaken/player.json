@@ -55,13 +55,6 @@
       "from": "SS",
       "to": "SSS",
       "at": "2026-12-26T20:50:19.512Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "12",
-      "to": "13",
-      "at": "2026-12-24T21:57:52.528Z"
     }
   ],
   "achievements": [
@@ -173,12 +166,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 120
+      "value": 121
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 7
+      "value": 8
     },
     {
       "id": "escape-artist",
@@ -193,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-31",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-30",
         "cleared": 3,
@@ -487,18 +485,14 @@
         "date": "2026-11-01",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-31",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 22,
-    "run": 5,
+    "run": 0,
     "bestRun": 5,
-    "questsDone": 120,
+    "questsDone": 121,
     "bosses": [
+      "2026-12-28",
       "2026-12-21",
       "2026-12-14",
       "2026-12-07",
@@ -520,5 +514,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-30T23:22:45.118Z"
+  "syncedAt": "2026-12-31T22:39:05.864Z"
 }
